@@ -1,0 +1,291 @@
+[
+  {
+    "domain": "apify.com",
+    "registrableDomain": "apify.com",
+    "checkedAt": "2026-12-15T13:43:54.138398+00:00",
+    "rdapServer": "https://rdap.verisign.com/com/v1/",
+    "registrar": "Amazon Registrar, Inc.",
+    "registrarIanaId": "468",
+    "registrarAbuseEmail": "",
+    "registeredAt": "2009-06-02T17:14:10Z",
+    "expiresAt": "2035-06-02T17:14:10Z",
+    "updatedAt": "2026-05-16T16:53:04Z",
+    "domainStatus": [
+      "client transfer prohibited"
+    ],
+    "nameservers": [
+      "ns-1225.awsdns-25.org",
+      "ns-1928.awsdns-49.co.uk",
+      "ns-449.awsdns-56.com",
+      "ns-839.awsdns-40.net"
+    ],
+    "dnssec": true,
+    "domainAgeDays": 6404,
+    "a": [
+      "3.170.42.100",
+      "3.170.42.109",
+      "3.170.42.68",
+      "3.170.42.76"
+    ],
+    "aaaa": [
+      "2600:9000:2870:4400:9:a03e:6540:93a1",
+      "2600:9000:2870:5c00:9:a03e:6540:93a1",
+      "2600:9000:2870:7e00:9:a03e:6540:93a1",
+      "2600:9000:2870:b200:9:a03e:6540:93a1",
+      "2600:9000:2870:ca00:9:a03e:6540:93a1"
+    ],
+    "mx": [
+      "1 aspmx.l.google.com",
+      "10 aspmx2.googlemail.com",
+      "10 aspmx3.googlemail.com",
+      "5 alt1.aspmx.l.google.com",
+      "5 alt2.aspmx.l.google.com"
+    ],
+    "ns": [
+      "ns-1225.awsdns-25.org",
+      "ns-1928.awsdns-49.co.uk",
+      "ns-449.awsdns-56.com",
+      "ns-839.awsdns-40.net"
+    ],
+    "txt": [
+      "apple-domain-verification=A4eZHTuAHVZqRimj",
+      "tito-domain-verification=pbg2696rvzbax2t4dl7h5ynqm",
+      "openai-domain-verification=dv-WTM7Nna92Owwh4sgmDOVUyyt",
+      "ps-cd-verification=f20615bc-193c-4ee4-b41a-c4c09fcd7873",
+      "aisle-domain-verification-ymx7gd=j3J4hCmXHIc9R0RNQCfa8xdSf"
+    ],
+    "soa": {
+      "mname": "ns-839.awsdns-40.net",
+      "rname": "awsdns-hostmaster.amazon.com",
+      "serial": 1
+    },
+    "spf": "v=spf1 a mx include:_spf.google.com include:mailgun.org include:amazonses.com include:19497222.spf05.hubspotemail.net -all",
+    "hasDmarc": true,
+    "dmarc": [
+      "v=DMARC1; p=reject; sp=reject; pct=100; rua=mailto:dmarc-reports@apify.com; ri=604800"
+    ],
+    "emailProvider": "Google Workspace",
+    "dnsProvider": "AWS Route 53",
+    "verifications": [
+      "apple-domain",
+      "google-site",
+      "hubspot-developer",
+      "openai-domain",
+      "ps-cd"
+    ],
+    "httpStatus": 200,
+    "finalUrl": "https://apify.com",
+    "title": "Apify: Marketplace of ready-to-run tools for AI",
+    "metaDescription": "Thousands of tools to automate your business. Get real-time web data, track competitors, generate leads, and integrate your apps and AI agents.",
+    "language": "en",
+    "server": null,
+    "poweredBy": null,
+    "generator": null,
+    "cdn": "AWS CloudFront",
+    "technologies": [
+      "Google Tag Manager",
+      "HubSpot",
+      "Intercom",
+      "Magento",
+      "Next.js"
+    ],
+    "emails": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/apify",
+      "twitter": "https://x.com/apify",
+      "tiktok": "https://www.tiktok.com/@apifytech",
+      "github": "https://github.com/apify"
+    },
+    "phones": [],
+    "sslProtocol": "TLSv1.3",
+    "sslValid": true,
+    "sslIssuer": "Amazon",
+    "sslSubject": "*.apify.com",
+    "sslNotBefore": "2026-12-03T19:43:21+00:00",
+    "sslNotAfter": "2027-06-19T20:43:21+00:00",
+    "sslDaysLeft": 186,
+    "sslSans": [
+      "*.apify.com",
+      "apifier.com",
+      "*.apifier.com",
+      "apify.com"
+    ]
+  },
+  {
+    "domain": "allbirds.com",
+    "registrableDomain": "allbirds.com",
+    "checkedAt": "2026-12-15T13:43:54.138438+00:00",
+    "rdapServer": "https://rdap.verisign.com/com/v1/",
+    "registrar": "MarkMonitor Inc.",
+    "registrarIanaId": "292",
+    "registrarAbuseEmail": "",
+    "registeredAt": "2002-01-09T15:24:37Z",
+    "expiresAt": "2028-01-09T15:24:37Z",
+    "updatedAt": "2025-12-08T09:31:58Z",
+    "domainStatus": [
+      "client delete prohibited",
+      "client transfer prohibited",
+      "client update prohibited",
+      "server delete prohibited",
+      "server transfer prohibited"
+    ],
+    "nameservers": [
+      "ns1.markmonitor.com",
+      "ns2.markmonitor.com",
+      "ns3.markmonitor.com",
+      "ns4.markmonitor.com",
+      "ns5.markmonitor.com"
+    ],
+    "dnssec": false,
+    "domainAgeDays": 9105,
+    "a": [
+      "23.227.38.32"
+    ],
+    "mx": [
+      "0 allbirds-com.mail.protection.outlook.com"
+    ],
+    "ns": [
+      "ns1.markmonitor.com",
+      "ns2.markmonitor.com",
+      "ns3.markmonitor.com",
+      "ns4.markmonitor.com",
+      "ns5.markmonitor.com"
+    ],
+    "txt": [
+      "MS=ms40651830",
+      "MS=ms79507765",
+      "_uwa8l4amfi15ok42t5778dbyawkrwbd",
+      "apple-domain-verification=WZou6gNEgG7pdiR8",
+      "MS=A01B077C9CEAFC03E22F0B625C7E7600E37CC59A"
+    ],
+    "soa": {
+      "mname": "ns1.markmonitor.com",
+      "rname": "hostmaster.markmonitor.com",
+      "serial": 2026102801
+    },
+    "spf": "v=spf1 include:allbirds_com._es.easydmarc.com include:spf.protection.outlook.com ~all",
+    "hasDmarc": true,
+    "dmarc": [
+      "v=DMARC1;p=quarantine;pct=100;rua=mailto:postmaster@allbirds.com;ruf=mailto:postmaster@allbirds.com;fo=1"
+    ],
+    "emailProvider": "Microsoft 365",
+    "dnsProvider": null,
+    "verifications": [
+      "apple-domain",
+      "google-site",
+      "miro",
+      "rippling-domain"
+    ],
+    "httpStatus": 200,
+    "finalUrl": "https://www.allbirds.com/",
+    "title": "Allbirds: Comfortable, Sustainable Shoes & Apparel",
+    "metaDescription": "Allbirds: The world’s most comfortable shoes, flats, and clothing made with natural materials like merino wool and eucalyptus. FREE shipping & returns.",
+    "language": "en-US",
+    "server": "cloudflare",
+    "poweredBy": null,
+    "generator": null,
+    "cdn": "Cloudflare",
+    "technologies": [
+      "Google Tag Manager",
+      "Magento",
+      "Shopify",
+      "jQuery"
+    ],
+    "emails": [],
+    "social": {
+      "github": "https://github.com/allbirds"
+    },
+    "phones": [],
+    "sslProtocol": "TLSv1.3",
+    "sslValid": true,
+    "sslIssuer": "Let's Encrypt",
+    "sslSubject": "allbirds.com",
+    "sslNotBefore": "2026-12-07T20:57:56+00:00",
+    "sslNotAfter": "2027-03-07T20:57:55+00:00",
+    "sslDaysLeft": 82,
+    "sslSans": [
+      "allbirds.com"
+    ]
+  },
+  {
+    "domain": "notion.so",
+    "registrableDomain": "notion.so",
+    "checkedAt": "2026-12-15T13:43:54.138472+00:00",
+    "rdapServer": null,
+    "whoisError": "no RDAP server for .so",
+    "a": [
+      "208.103.161.1",
+      "208.103.161.16",
+      "208.103.161.17",
+      "208.103.161.2"
+    ],
+    "aaaa": [
+      "2602:f79a:0:1::1",
+      "2602:f79a:0:1::2",
+      "2602:f79a::1",
+      "2602:f79a::2"
+    ],
+    "ns": [
+      "dana.ns.cloudflare.com",
+      "woz.ns.cloudflare.com"
+    ],
+    "txt": [
+      "_eohaffzltripfzavo0ehlmi84k0tkxw",
+      "facebook-domain-verification=2agf76ffad9vxlxya597jrzil7xoxf",
+      "google-site-verification=01Xid8U6cE4LuiG2OeRTL-hnDC9MxKvVD6mAgAS51Oo",
+      "google-site-verification=LBOGI6TChsA_9vwaJYLU7RXgunDGAWKG0fcHxiU2-o4",
+      "google-site-verification=U2r6h9FWkKMadZDxW94daNJ1YUGXP-9_tJ7PUYfYz4c"
+    ],
+    "soa": {
+      "mname": "dana.ns.cloudflare.com",
+      "rname": "dns.cloudflare.com",
+      "serial": 2422501708
+    },
+    "spf": "v=spf1 ~all",
+    "hasDmarc": true,
+    "dmarc": [
+      "v=DMARC1; p=quarantine; pct=100; rua=mailto:re+1b3a27dd30bc@inbound.dmarcdigests.com;"
+    ],
+    "emailProvider": null,
+    "dnsProvider": "Cloudflare",
+    "verifications": [
+      "facebook-domain",
+      "google-site"
+    ],
+    "httpStatus": 200,
+    "finalUrl": "https://www.notion.com/",
+    "title": "A shared brain for your team and agents | Notion",
+    "metaDescription": "Notion is where your company’s knowledge and context lives so your team and agents can get more done, faster.",
+    "language": "en-us",
+    "server": "cloudflare",
+    "poweredBy": "Next.js",
+    "generator": null,
+    "cdn": "Cloudflare",
+    "technologies": [
+      "Next.js"
+    ],
+    "emails": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/notionhq",
+      "twitter": "https://twitter.com/NotionHQ",
+      "facebook": "https://www.facebook.com/NotionHQ",
+      "instagram": "https://www.instagram.com/notionhq",
+      "youtube": "https://www.youtube.com/channel/UCoSvlWS5XcwaSzIcbuJ-Ysg"
+    },
+    "phones": [],
+    "sslProtocol": "TLSv1.3",
+    "sslValid": true,
+    "sslIssuer": "Google Trust Services",
+    "sslSubject": "notion.so",
+    "sslNotBefore": "2026-12-10T00:00:33+00:00",
+    "sslNotAfter": "2027-03-10T01:00:17+00:00",
+    "sslDaysLeft": 84,
+    "sslSans": [
+      "notion.so",
+      "*.notion.so",
+      "*.dev.notion.so",
+      "*.stg.notion.so",
+      "*.www.notion.so"
+    ]
+  }
+]

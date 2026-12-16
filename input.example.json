@@ -1,0 +1,8 @@
+{
+  "domains": [
+    "apify.com",
+    "allbirds.com",
+    "notion.so"
+  ],
+  "concurrency": 4
+}
